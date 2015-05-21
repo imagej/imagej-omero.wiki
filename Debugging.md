@@ -1,4 +1,4 @@
-The easiest way to debug ImageJ-OMERO functionality is via [remote debugging](http://java.dzone.com/articles/how-debug-remote-java-applicat).
+One powerful way to debug ImageJ-OMERO functionality is via [remote debugging](http://java.dzone.com/articles/how-debug-remote-java-applicat).
 
 ## Steps
 
@@ -23,3 +23,7 @@ If you are running ImageJ scripts from the OMERO server, you can use remote debu
 ## Pitfalls
 
 * Line numbers will only make sense if the versions of all involved libraries match between your ImageJ installation and the Maven dependencies in your imagej-omero project. If things do not match, you can tweak them in your IDE by editing the `pom.xml` file and changing them yourself by setting the relevant version properties—e.g., add `<properties><scifio.version>0.23.0</scifio.version></properties>` if your ImageJ has `scifio-0.23.0.jar` in its `jars` folder.
+
+# See also
+
+* [Attaching to ImageJ instances](http://imagej.net/Debugging#Attaching_to_ImageJ_instances) section of ImageJ's [debugging guide](http://imagej.net/Debugging)
